@@ -11,3 +11,10 @@ This page is meant to record progress on page, as the project evolves and mature
 
 https://user-images.githubusercontent.com/10388612/232896310-da4ec9e0-e536-4ee7-9a36-8e7aef5c8512.mov
 
+## Sun 7 May
+
+Today I've completed the room joining functionality in that, now one can not just search for and have available rooms displayed, but you can actually join them and receive messages on that channel, showing the message content and from who it came. 
+
+<img width="837" alt="image" src="https://user-images.githubusercontent.com/10388612/236675529-4f811b9f-e0b1-4e2d-a9a4-2023e3b5cefc.png">
+
+
