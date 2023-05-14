@@ -20,4 +20,5 @@ Today I've completed the room joining functionality in that, now one can not jus
 ## Sun 14 May
 
 Today it's all about UI/UX I've designed an app icon for SweetIRC:
+<img width="513" alt="image" src="https://github.com/stoiandan/SweetIRC/assets/10388612/5675fa52-21a2-4ea0-96ec-1827b63101a2">
 
